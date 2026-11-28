@@ -35,7 +35,7 @@ export default function About() {
                 </div>
                 <div className="hidden md:flex md:flex-col">
                     <p className="mb-2">Made by hand using ♡, HTML, CSS, and TS</p>
-                    <p className="mb-2">Last updated: September 2026</p>
+                    <p className="mb-2">Last updated: November 2026</p>
                 </div>
             </div>
         </div>

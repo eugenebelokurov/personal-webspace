@@ -14,7 +14,6 @@ export async function getWorkStuff(numberOfPosts?: number) {
     const dir = "app/work-stuff/posts"
 
     const listOfWorkStuff = getMDXFiles(dir)
-    console.log(listOfWorkStuff)
 
     const postPromises = listOfWorkStuff.map(async(post) => {
         const postContent = await import(`./posts/${post}`)

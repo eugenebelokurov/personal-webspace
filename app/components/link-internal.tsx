@@ -9,7 +9,8 @@ export default function InternalLink( {href, content } : InternalLinkProps) {
     return (
         <Link 
             href={href}
-            className="italic hover:underline hover:underline-offset-4"
+            
+            className="underline underline-offset-4 mb-2"
         >
             {content}
         </Link>

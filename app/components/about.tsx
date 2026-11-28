@@ -18,7 +18,7 @@ export default function About() {
                         width={111}
                     />
                     <p className="font-bold">Eugene Belokurov</p>
-                    <p className="italic mb-2">Gardner of this webspace</p>
+                    <p className="mb-2 text-[#72726E]">Gardener of this webspace</p>
                     <p className="mb-2">
                         Things I’m interested at currently: getting better at my job, 
                         supporting{" "}

@@ -3,7 +3,7 @@ interface ExternalLinkProps {
     content: string,
 }
 
-export default function ExternalLink( {href, content } : ExternalLinkProps) {
+export default function ExternalLink({ href, content } : ExternalLinkProps) {
     return (
         <a 
             href={href}
